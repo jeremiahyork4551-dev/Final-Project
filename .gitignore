@@ -1,0 +1,4 @@
+bin/
+*.class
+tickets.dat
+test_tickets.dat
