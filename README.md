@@ -1,4 +1,4 @@
-# TicketDesk — A Simple IT Help Desk Tracker
+# TicketDesk: A Simple IT Help Desk Tracker
 
 TicketDesk is a Java command-line program that a help desk technician uses to track IT problems. Each problem is entered as a **hardware**, **network**, or **software** ticket. Each type stores its own details and calculates its own urgency score. The technician can view all tickets sorted by urgency, look one up by ID, and move it from Open to In Progress to Closed. Tickets are saved to a file, so they're still there the next time the program runs.
 
